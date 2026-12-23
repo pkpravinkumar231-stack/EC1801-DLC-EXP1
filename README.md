@@ -84,7 +84,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-![image alt](
+![image alt](https://github.com/pkpravinkumar231-stack/EC1801-DLC-EXP1/blob/8ba1e14398bb4d09a1fdd8726841faf14e5a5860/Screenshot%202026-10-24%20111406.png)
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
